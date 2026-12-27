@@ -257,12 +257,27 @@ function initEasterEgg() {
   });
 }
 
+function initSilentVideos() {
+  document.querySelectorAll("video").forEach((vid) => {
+    vid.muted = true;
+    vid.defaultMuted = true;
+    vid.volume = 0;
+    vid.addEventListener("volumechange", () => {
+      if (!vid.muted || vid.volume !== 0) {
+        vid.muted = true;
+        vid.volume = 0;
+      }
+    });
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initThemeColorObserver();
   initCardFloatAndTilt();
   initScrollReveal();
   initScrollProgressAndParallax();
   initMediaTabs();
+  initSilentVideos();
   initCopyEmail();
   initEasterEgg();
 });
