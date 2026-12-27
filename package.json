@@ -1,0 +1,16 @@
+{
+  "name": "rajesh-dinda-eleventy",
+  "version": "1.0.0",
+  "description": "Personal portfolio of Rajesh Dinda — AI/ML Engineer (Eleventy, rafaelconde-inspired full-bleed wave layout)",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "author": "Rajesh Dinda",
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1",
+    "html-minifier": "^4.0.0",
+    "uglify-js": "^3.19.3"
+  }
+}

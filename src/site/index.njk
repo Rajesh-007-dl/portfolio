@@ -1,0 +1,637 @@
+---
+layout: layouts/base.njk
+title: Rajesh Dinda — AI/ML Engineer
+description: AI/ML Engineer building multi-agent systems, quantized LLM firewalls, RAG pipelines, and AWS MLOps.
+---
+
+<nav class="mini-nav" aria-label="Quick navigation">
+  <a href="#prompt-firewall" class="hide-sm">Work</a>
+  <a href="#stack" class="hide-sm">Stack</a>
+  <a href="#about" class="hide-sm">About</a>
+  <a href="/assets/Rajesh_Dinda_resume.pdf" target="_blank" rel="noreferrer" class="mini-nav-primary">Resume</a>
+</nav>
+
+<div class="papa-wrapper">
+
+  <!-- ==================== HERO (#FFFFFF crisp Rafa style!) ==================== -->
+  <section id="top" class="section big-hero-six" data-theme-color="rgb(255, 255, 255)">
+    <div class="main-content-wrapper">
+      <p class="hero-lead">
+        <button type="button" class="ninja-links" data-easter>Hi, my name is</button>
+      </p>
+      <h1>Rajesh<span id="extra-part-of-name"> Dinda</span></h1>
+      <p class="hero-sub">I design and build AI agents, firewalls, and stuff that actually ships.</p>
+      <div class="links-row">
+        <a href="#prompt-firewall" class="external-link no-arrow">See my work ↓</a>
+        <a href="/assets/Rajesh_Dinda_resume.pdf" target="_blank" rel="noreferrer" class="external-link">Resume (PDF)</a>
+        <a href="https://github.com/Rajesh-007-dl" target="_blank" rel="noreferrer" class="external-link">GitHub</a>
+        <a href="https://www.linkedin.com/in/rajesh-dinda/" target="_blank" rel="noreferrer" class="external-link">LinkedIn</a>
+      </div>
+    </div>
+
+    <svg class="wave wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#0D0D0D" d="M0,62 C260,122 540,4 820,58 C1080,108 1280,26 1440,66 L1440,120 L0,120 Z"/>
+    </svg>
+  </section>
+
+  <!-- ==================== 01. PROMPT FIREWALL (.retro #0D0D0D) ==================== -->
+  <section id="prompt-firewall" class="section retro" data-theme-color="rgb(13, 13, 13)">
+    <div class="main-content-wrapper">
+      <div class="content reveal">
+        <span class="timestamp">2026</span>
+        <h2>Prompt Firewall</h2>
+        <p>
+          A 5-phase security gateway shielding LLM endpoints from prompt injection, jailbreaks,
+          credential leaks, and tenant-isolation attacks. Quantized from FP32 PyTorch down to an
+          INT8 ONNX model so it runs comfortably under tight memory budgets.
+        </p>
+        <div class="meta-line">180 MB → 23 MB (-87%) · &lt;150 MB RAM · 6–10 ms · 181/196 · 0 FP</div>
+        <div class="tech-row" aria-label="Technologies used">
+          <span class="tech-chip">ONNX INT8</span>
+          <span class="tech-chip">MiniLM-L12-v2</span>
+          <span class="tech-chip">Presidio</span>
+          <span class="tech-chip">SpaCy</span>
+          <span class="tech-chip">FastAPI</span>
+          <span class="tech-chip">Garak</span>
+          <span class="tech-chip">SQLite</span>
+        </div>
+        <div class="links-row">
+          <a href="https://github.com/Rajesh-007-dl/prompt-firewall" target="_blank" rel="noreferrer" class="external-link">
+            View on GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="showcase reveal">
+        <div class="card">
+          <img
+            src="/assets/prompt-firewall-dashboard.png?v={{ build.assetVersion }}"
+            alt="Prompt Firewall live governance dashboard"
+            class="card-media"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      </div>
+    </div>
+
+    <svg class="wave wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#EAE9EA" d="M0,48 C300,118 620,8 920,66 C1160,112 1320,40 1440,56 L1440,120 L0,120 Z"/>
+    </svg>
+  </section>
+
+  <!-- ==================== 02. SAFEPAY-AGENT (.handmirror #EAE9EA) ==================== -->
+  <section id="safepay" class="section handmirror flip" data-theme-color="rgb(234, 233, 234)">
+    <div class="main-content-wrapper">
+      <div class="content reveal">
+        <span class="timestamp">2026</span>
+        <h2>SafePay-Agent</h2>
+        <p>
+          A self-correcting invoice reconciliation agent built as a LangGraph state machine powered
+          by Gemini. If <code>qty × unit_price ≠ line_total</code>, it rejects the extraction and
+          loops back automatically — always preferring escalation over false approval.
+        </p>
+        <div class="meta-line">Self-Correcting Loop · 3-Tier PO Matching · Audit UI</div>
+        <div class="tech-row" aria-label="Technologies used">
+          <span class="tech-chip">LangGraph</span>
+          <span class="tech-chip">Gemini API</span>
+          <span class="tech-chip">FAISS</span>
+          <span class="tech-chip">Sentence-Transformers</span>
+          <span class="tech-chip">Streamlit</span>
+          <span class="tech-chip">Python</span>
+        </div>
+        <div class="links-row">
+          <a href="https://github.com/Rajesh-007-dl/SafePay-Agent" target="_blank" rel="noreferrer" class="external-link">
+            View on GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="showcase reveal" data-media-group="safepay">
+        <div class="media-tabs" role="tablist">
+          <button type="button" class="media-tab is-active" data-target="demo">Demo Video</button>
+          <button type="button" class="media-tab" data-target="arch">Architecture</button>
+        </div>
+        <div class="card card-light">
+          <div class="card-panel is-active" data-panel="demo">
+            <video
+              class="card-media"
+              controls
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              poster="https://github.com/user-attachments/assets/28eae5c6-d29c-4e12-b02f-4807d0e86839"
+            >
+              <source src="https://raw.githubusercontent.com/Rajesh-007-dl/SafePay-Agent/HEAD/media/Demo%20video.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="card-panel" data-panel="arch">
+            <img
+              src="https://github.com/user-attachments/assets/28eae5c6-d29c-4e12-b02f-4807d0e86839"
+              alt="SafePay-Agent multi-agent LangGraph architecture"
+              class="card-media-contain"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg class="wave wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#FFA000" d="M0,74 C260,12 580,118 900,46 C1160,-10 1320,82 1440,58 L1440,120 L0,120 Z"/>
+    </svg>
+  </section>
+
+  <!-- ==================== 03. AVM ON AWS (.sketch #FFA000) ==================== -->
+  <section id="avm" class="section sketch" data-theme-color="rgb(255, 160, 0)">
+    <div class="main-content-wrapper">
+      <div class="content reveal">
+        <span class="timestamp">2026</span>
+        <h2>AVM on AWS</h2>
+        <p>
+          End-to-end housing valuation MLOps pipeline with chronological leakage-free splits,
+          XGBoost + Optuna tuning, MLflow tracking, FastAPI &amp; Streamlit containers, GitHub
+          Actions CI/CD, and dual-service deployment on AWS S3 &amp; ECS Fargate.
+        </p>
+        <div class="meta-line">Chronological Splits · Dual ECS Services · Automated CI/CD</div>
+        <div class="tech-row" aria-label="Technologies used">
+          <span class="tech-chip">XGBoost</span>
+          <span class="tech-chip">Optuna</span>
+          <span class="tech-chip">MLflow</span>
+          <span class="tech-chip">FastAPI</span>
+          <span class="tech-chip">Streamlit</span>
+          <span class="tech-chip">Docker</span>
+          <span class="tech-chip">AWS S3 / ECR / ECS</span>
+          <span class="tech-chip">GitHub Actions</span>
+        </div>
+        <div class="links-row">
+          <a href="https://github.com/Rajesh-007-dl/automated-valuation-model-aws-mlops" target="_blank" rel="noreferrer" class="external-link">
+            View on GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="showcase reveal" data-media-group="avm">
+        <div class="media-tabs" role="tablist">
+          <button type="button" class="media-tab is-active" data-target="video">Demo Video</button>
+          <button type="button" class="media-tab" data-target="dash">Dashboard</button>
+        </div>
+        <div class="card">
+          <div class="card-panel is-active" data-panel="video">
+            <video
+              class="card-media"
+              controls
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              poster="/assets/avm-dashboard.png?v={{ build.assetVersion }}"
+            >
+              <source src="/assets/avm-demo.mp4?v={{ build.assetVersion }}" type="video/mp4" />
+            </video>
+          </div>
+          <div class="card-panel" data-panel="dash">
+            <img src="/assets/avm-dashboard.png?v={{ build.assetVersion }}" alt="AVM Streamlit dashboard" class="card-media" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg class="wave wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#060606" d="M0,42 C320,108 660,12 990,74 C1210,114 1340,42 1440,48 L1440,120 L0,120 Z"/>
+    </svg>
+  </section>
+
+  <!-- ==================== 04. ROLE-BASED CHATBOT (.thwip #060606 + #f0d8fd) ==================== -->
+  <section id="rbac" class="section thwip flip" data-theme-color="rgb(6, 6, 6)">
+    <div class="main-content-wrapper">
+      <div class="content reveal">
+        <span class="timestamp">2026</span>
+        <h2>Role-Based Chatbot</h2>
+        <p>
+          An enterprise document assistant with strict departmental clearance (RBAC). Routes
+          analytical questions to read-only DuckDB SQL and policy docs to ChromaDB + Cohere
+          Reranking — tested end-to-end with Pytest and Playwright.
+        </p>
+        <div class="meta-line">Read-Only SQL Sandboxing · Hybrid RAG · E2E Verified</div>
+        <div class="tech-row" aria-label="Technologies used">
+          <span class="tech-chip">FastAPI</span>
+          <span class="tech-chip">DuckDB</span>
+          <span class="tech-chip">ChromaDB</span>
+          <span class="tech-chip">Cohere Reranker</span>
+          <span class="tech-chip">Bcrypt</span>
+          <span class="tech-chip">Playwright</span>
+          <span class="tech-chip">Pytest</span>
+          <span class="tech-chip">Streamlit</span>
+        </div>
+        <div class="links-row">
+          <a href="https://github.com/Rajesh-007-dl/role-based-chatbot" target="_blank" rel="noreferrer" class="external-link">
+            View on GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="showcase reveal" data-media-group="rbac">
+        <div class="media-tabs" role="tablist">
+          <button type="button" class="media-tab is-active" data-target="walk">Walkthrough</button>
+          <button type="button" class="media-tab" data-target="chat">Dashboard</button>
+          <button type="button" class="media-tab" data-target="upload">Ingestion</button>
+        </div>
+        <div class="card">
+          <div class="card-panel is-active" data-panel="walk">
+            <video
+              class="card-media"
+              controls
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              poster="/assets/rbac-dashboard.png?v={{ build.assetVersion }}"
+            >
+              <source src="/assets/rbac-demo.webm?v={{ build.assetVersion }}" type="video/webm" />
+            </video>
+          </div>
+          <div class="card-panel" data-panel="chat">
+            <img src="/assets/rbac-dashboard.png?v={{ build.assetVersion }}" alt="Role-Based Chatbot dashboard" class="card-media" loading="lazy" />
+          </div>
+          <div class="card-panel" data-panel="upload">
+            <img src="/assets/rbac-upload.png?v={{ build.assetVersion }}" alt="Role-partitioned upload portal" class="card-media" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg class="wave wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#DEC19A" d="M0,62 C290,118 640,4 960,58 C1200,98 1340,28 1440,60 L1440,120 L0,120 Z"/>
+    </svg>
+  </section>
+
+  <!-- ==================== 05. RIPPLESIM (.spatialty-coffee #DEC19A) ==================== -->
+  <section id="ripplesim" class="section spatialty-coffee" data-theme-color="rgb(222, 193, 154)">
+    <div class="main-content-wrapper">
+      <div class="content reveal">
+        <span class="timestamp">2026</span>
+        <h2>RippleSim</h2>
+        <p>
+          Sanitized public case study for a 5-phase agent-based scenario simulation platform:
+          documents become persistent knowledge graphs, stakeholder personas interact across three
+          social dynamics with temporal branching, and ReACT reports can be interrogated 1-on-1.
+        </p>
+        <div class="meta-line">5-Phase Pipeline · 159,156 Nodes · 239,169 Relationships · MIT</div>
+        <div class="tech-row" aria-label="Technologies used">
+          <span class="tech-chip">Python</span>
+          <span class="tech-chip">Knowledge Graphs</span>
+          <span class="tech-chip">Neo4j Aura</span>
+          <span class="tech-chip">Multi-Agent Sim</span>
+          <span class="tech-chip">ReACT Agent</span>
+          <span class="tech-chip">DeepEval</span>
+          <span class="tech-chip">OCR</span>
+        </div>
+        <div class="links-row">
+          <a href="https://github.com/Rajesh-007-dl/ripple-sim" target="_blank" rel="noreferrer" class="external-link">
+            View Case Study
+          </a>
+        </div>
+      </div>
+
+      <div class="showcase reveal">
+        <div class="card">
+          <div class="ripple-card-inner">
+            <svg viewBox="0 0 560 320" width="100%" role="img" aria-label="RippleSim 5-phase simulation diagram">
+              <circle cx="280" cy="160" r="140" fill="none" stroke="rgba(222,193,154,0.16)" stroke-width="1.5"/>
+              <circle cx="280" cy="160" r="100" fill="none" stroke="rgba(222,193,154,0.24)" stroke-width="1.5"/>
+              <circle cx="280" cy="160" r="60" fill="none" stroke="rgba(222,193,154,0.34)" stroke-width="1.5"/>
+              <g font-family="ui-monospace, monospace" font-size="11" fill="#F6E7D4" text-anchor="middle">
+                <line x1="90" y1="86" x2="215" y2="140" stroke="#DEC19A" stroke-width="2" stroke-dasharray="5 5"/>
+                <line x1="90" y1="234" x2="215" y2="180" stroke="#DEC19A" stroke-width="2" stroke-dasharray="5 5"/>
+                <line x1="345" y1="140" x2="470" y2="86" stroke="#DEC19A" stroke-width="2" stroke-dasharray="5 5"/>
+                <line x1="345" y1="180" x2="470" y2="234" stroke="#DEC19A" stroke-width="2" stroke-dasharray="5 5"/>
+                <rect x="22" y="54" width="136" height="58" rx="14" fill="#441A08" stroke="#DEC19A" stroke-width="1.5"/>
+                <text x="90" y="79" fill="#DEC19A" font-size="9">PHASE 01</text>
+                <text x="90" y="98" font-weight="700">Knowledge Graph</text>
+                <rect x="22" y="206" width="136" height="58" rx="14" fill="#441A08" stroke="#DEC19A" stroke-width="1.5"/>
+                <text x="90" y="231" fill="#DEC19A" font-size="9">PHASE 02</text>
+                <text x="90" y="250" font-weight="700">Persona Synthesis</text>
+                <circle cx="280" cy="160" r="56" fill="#723118" stroke="#DEC19A" stroke-width="2.5"/>
+                <text x="280" y="152" fill="#DEC19A" font-size="9">PHASE 03</text>
+                <text x="280" y="170" font-weight="700" font-size="12">Temporal</text>
+                <text x="280" y="185" font-weight="700" font-size="12">Branching</text>
+                <rect x="402" y="54" width="136" height="58" rx="14" fill="#441A08" stroke="#DEC19A" stroke-width="1.5"/>
+                <text x="470" y="79" fill="#DEC19A" font-size="9">PHASE 04</text>
+                <text x="470" y="98" font-weight="700">ReACT + DeepEval</text>
+                <rect x="402" y="206" width="136" height="58" rx="14" fill="#441A08" stroke="#DEC19A" stroke-width="1.5"/>
+                <text x="470" y="231" fill="#DEC19A" font-size="9">PHASE 05</text>
+                <text x="470" y="250" font-weight="700">Interrogation</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg class="wave wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#301800" d="M0,78 C320,8 660,118 980,44 C1210,-8 1340,74 1440,56 L1440,120 L0,120 Z"/>
+    </svg>
+  </section>
+
+  <!-- ==================== 06. MULTIMODAL EPIDEMIC FORECASTING (#301800 espresso!) ==================== -->
+  <section id="epidemic" class="section espresso flip" data-theme-color="rgb(48, 24, 0)">
+    <div class="main-content-wrapper">
+      <div class="content reveal">
+        <span class="timestamp">2026 · Research</span>
+        <h2>Epidemic Forecasting</h2>
+        <p>
+          Unified benchmark spanning Hybrid Auto-ARIMA + XGBoost, Holt-Winters + RF,
+          Neural-SEIR-PINN (physics-constrained Bi-LSTM), and PatchTST across 1,143 daily
+          observations of epidemic, mobility, and policy data.
+        </p>
+        <div class="meta-line">1,143 Daily Obs · PINN R² = 0.86 (vs 0.76 ARIMA-XGB)</div>
+        <div class="tech-row" aria-label="Technologies used">
+          <span class="tech-chip">PyTorch</span>
+          <span class="tech-chip">Neural-SEIR-PINN</span>
+          <span class="tech-chip">PatchTST</span>
+          <span class="tech-chip">XGBoost</span>
+          <span class="tech-chip">Auto-ARIMA</span>
+          <span class="tech-chip">Holt-Winters</span>
+          <span class="tech-chip">Random Forest</span>
+        </div>
+        <div class="links-row">
+          <a href="https://github.com/Rajesh-007-dl/multimodal-epidemic-forecasting" target="_blank" rel="noreferrer" class="external-link">
+            Read Paper Repo
+          </a>
+        </div>
+      </div>
+
+      <div class="showcase reveal">
+        <div class="stacked-showcase">
+          <div class="card card-light">
+            <img src="/assets/epidemic-pinn.png?v={{ build.assetVersion }}" alt="Neural-SEIR-PINN recovery forecast" class="card-media-contain" loading="lazy" />
+          </div>
+          <div class="card card-light">
+            <img src="/assets/epidemic-compare.png?v={{ build.assetVersion }}" alt="PINN vs PatchTST comparison" class="card-media-contain" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg class="wave wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#FFFFFF" d="M0,44 C260,116 620,6 960,64 C1180,104 1340,36 1440,54 L1440,120 L0,120 Z"/>
+    </svg>
+  </section>
+
+  <!-- ==================== 07. FROM-SCRATCH GPT & AUTOGRAD (.layout #FFFFFF + #50C54C) ==================== -->
+  <section id="scratch" class="section layout" data-theme-color="rgb(255, 255, 255)">
+    <div class="main-content-wrapper">
+      <div class="content reveal">
+        <span class="timestamp">2025–2026</span>
+        <h2>GPT &amp; Autograd</h2>
+        <p>
+          Two first-principles builds without shortcuts: a pure-Python reverse-mode backprop engine
+          with zero ML libraries, and a 3-layer, 4-head (~155K-param) causal GPT Transformer trained
+          across multiple datasets to study how structure shapes generation.
+        </p>
+        <div class="meta-line">0 ML Libs · 3L · 4H · ~155K Params · Loss ≈ 0.85</div>
+        <div class="tech-row" aria-label="Technologies used">
+          <span class="tech-chip">PyTorch</span>
+          <span class="tech-chip">Pure Python</span>
+          <span class="tech-chip">Causal Attention</span>
+          <span class="tech-chip">NewGELU</span>
+          <span class="tech-chip">Topological Backprop</span>
+          <span class="tech-chip">TensorBoard</span>
+        </div>
+        <div class="links-row">
+          <a href="https://github.com/Rajesh-007-dl/Character-Level-Transformer-from-scratch" target="_blank" rel="noreferrer" class="external-link">
+            GPT Repo
+          </a>
+          <a href="https://github.com/Rajesh-007-dl/Deep-Neural-Net-from-scratch" target="_blank" rel="noreferrer" class="external-link">
+            Autograd Repo
+          </a>
+        </div>
+      </div>
+
+      <div class="showcase reveal" data-media-group="scratch">
+        <div class="media-tabs" role="tablist">
+          <button type="button" class="media-tab is-active" data-target="loss">GPT Loss</button>
+          <button type="button" class="media-tab" data-target="nn">Neural Net</button>
+          <button type="button" class="media-tab" data-target="graph">Autograd Graph</button>
+        </div>
+        <div class="card card-light">
+          <div class="card-panel is-active" data-panel="loss">
+            <img src="/assets/gpt-loss.png?v={{ build.assetVersion }}" alt="Character-level GPT training loss curve" class="card-media-contain" loading="lazy" />
+          </div>
+          <div class="card-panel" data-panel="nn">
+            <img src="/assets/nn-diagram.png?v={{ build.assetVersion }}" alt="Neural network diagram" class="card-media-contain" loading="lazy" />
+          </div>
+          <div class="card-panel" data-panel="graph">
+            <img src="/assets/autograd-graph.svg?v={{ build.assetVersion }}" alt="Autograd forward computation graph" class="card-media-contain" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg class="wave wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#0E1E25" d="M0,68 C290,10 620,120 940,48 C1180,-6 1320,82 1440,54 L1440,120 L0,120 Z"/>
+    </svg>
+  </section>
+
+  <!-- ==================== 08. MEDICAL REASONING QLORA (#0E1E25) ==================== -->
+  <section id="medical" class="section slate-dark flip" data-theme-color="rgb(14, 30, 37)">
+    <div class="main-content-wrapper">
+      <div class="content reveal">
+        <span class="timestamp">2025</span>
+        <h2>Medical Reasoning LLM</h2>
+        <p>
+          Fine-tuned <strong>DeepSeek-R1-Distill-Llama-8B</strong> for structured clinical reasoning
+          (<em>Symptoms → Causes → Precautions → Red Flags</em>) via Unsloth 4-bit QLoRA — running
+          comfortably inside a 6 GB laptop GPU.
+        </p>
+        <div class="meta-line">8B Params · 4-Bit QLoRA · RTX 4050 (6 GB VRAM) · r=16</div>
+        <div class="tech-row" aria-label="Technologies used">
+          <span class="tech-chip">DeepSeek-R1-8B</span>
+          <span class="tech-chip">Unsloth</span>
+          <span class="tech-chip">PEFT / LoRA</span>
+          <span class="tech-chip">TRL</span>
+          <span class="tech-chip">BitsAndBytes</span>
+          <span class="tech-chip">PyTorch</span>
+          <span class="tech-chip">CUDA</span>
+        </div>
+        <div class="links-row">
+          <a href="https://github.com/Rajesh-007-dl/Fine-Tuned-Medical-Reasoning-Model" target="_blank" rel="noreferrer" class="external-link">
+            View on GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="showcase reveal">
+        <div class="card">
+          <div class="qlora-terminal">
+            <div class="dim"># Hardware-constrained clinical SFT</div>
+            <div><span class="key">model</span>   = <span class="val">"DeepSeek-R1-Distill-Llama-8B"</span></div>
+            <div><span class="key">dataset</span> = <span class="val">"medical-o1-reasoning-SFT"</span></div>
+            <div><span class="key">method</span>  = <span class="val">"Unsloth QLoRA (4-bit, r=16)"</span></div>
+            <div><span class="key">targets</span> = [q, k, v, o, gate, up, down]</div>
+            <div class="qlora-bar" aria-hidden="true"><div class="qlora-bar-fill"></div></div>
+            <div class="dim">6 GB VRAM Laptop GPU · Local Inference Ready</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg class="wave wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#EAE9EA" d="M0,52 C320,118 680,8 1000,66 C1220,104 1340,34 1440,56 L1440,120 L0,120 Z"/>
+    </svg>
+  </section>
+
+  <!-- ==================== 09. CORE STACK (prominent full-bleed band!) ==================== -->
+  <section id="stack" class="section stack-band" data-theme-color="rgb(234, 233, 234)">
+    <div class="stack-inner reveal">
+      <span class="timestamp">Tools &amp; Technologies</span>
+      <h2>Core Stack</h2>
+      <p style="font-size:18px;color:#334155;max-width:640px;margin:14px 0 0;line-height:1.55;">
+        The languages, frameworks, quantization tooling, and cloud infrastructure I reach for when
+        turning prototypes into reliable AI systems.
+      </p>
+
+      <div class="stack-grid">
+        <div class="stack-card" style="--stack-accent:#50C54C;">
+          <h3>ML &amp; LLMs</h3>
+          <div class="stack-chips">
+            <span class="stack-chip">Python</span>
+            <span class="stack-chip">PyTorch</span>
+            <span class="stack-chip">XGBoost</span>
+            <span class="stack-chip">Scikit-learn</span>
+            <span class="stack-chip">Unsloth QLoRA</span>
+            <span class="stack-chip">PEFT / LoRA</span>
+            <span class="stack-chip">Hugging Face</span>
+            <span class="stack-chip">YOLOv8</span>
+          </div>
+        </div>
+
+        <div class="stack-card" style="--stack-accent:#FFA000;">
+          <h3>Agents &amp; RAG</h3>
+          <div class="stack-chips">
+            <span class="stack-chip">LangGraph</span>
+            <span class="stack-chip">LangChain</span>
+            <span class="stack-chip">Google ADK</span>
+            <span class="stack-chip">Gemini API</span>
+            <span class="stack-chip">MCP</span>
+            <span class="stack-chip">DeepEval</span>
+            <span class="stack-chip">FAISS</span>
+            <span class="stack-chip">Cohere Rerank</span>
+          </div>
+        </div>
+
+        <div class="stack-card" style="--stack-accent:#0E1E25;">
+          <h3>Backend &amp; MLOps</h3>
+          <div class="stack-chips">
+            <span class="stack-chip">FastAPI</span>
+            <span class="stack-chip">Docker</span>
+            <span class="stack-chip">AWS S3</span>
+            <span class="stack-chip">ECS Fargate</span>
+            <span class="stack-chip">MLflow</span>
+            <span class="stack-chip">Optuna</span>
+            <span class="stack-chip">GitHub Actions</span>
+            <span class="stack-chip">Playwright</span>
+          </div>
+        </div>
+
+        <div class="stack-card" style="--stack-accent:#723118;">
+          <h3>Optimization &amp; Data</h3>
+          <div class="stack-chips">
+            <span class="stack-chip">ONNX INT8</span>
+            <span class="stack-chip">Presidio</span>
+            <span class="stack-chip">SpaCy</span>
+            <span class="stack-chip">Garak</span>
+            <span class="stack-chip">Neo4j Aura</span>
+            <span class="stack-chip">DuckDB</span>
+            <span class="stack-chip">ChromaDB</span>
+            <span class="stack-chip">C</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg class="wave wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#FFFFFF" d="M0,48 C290,114 660,10 980,68 C1220,110 1340,36 1440,56 L1440,120 L0,120 Z"/>
+    </svg>
+  </section>
+
+  <!-- ==================== 10. ABOUT & FOOTER (.miscelanious #FFFFFF) ==================== -->
+  <section id="about" class="section miscelanious no-wave" data-theme-color="rgb(255, 255, 255)">
+    <div class="misc-inner reveal">
+      <span class="timestamp">Kolkata, India · Open to Roles</span>
+      <h2 style="font-family:var(--rounded);font-size:clamp(2.4rem,5vw,3.8rem);font-weight:800;letter-spacing:-0.035em;margin:0;color:#0e1e25;">
+        Let&rsquo;s build reliable AI together.
+      </h2>
+      <p style="font-size:19px;color:#475569;max-width:680px;margin:16px 0 0;">
+        B.Tech CS (AI &amp; ML) student at IEM Kolkata building multi-agent systems, LLM security
+        gateways, and resource-efficient ML pipelines.
+      </p>
+
+      <div class="links-row">
+        <a href="/assets/Rajesh_Dinda_resume.pdf" target="_blank" rel="noreferrer" class="external-link">Resume (PDF)</a>
+        <button type="button" class="external-link no-arrow" data-copy-email="rajeshdinda9434@gmail.com">Copy Email</button>
+        <a href="https://github.com/Rajesh-007-dl" target="_blank" rel="noreferrer" class="external-link">GitHub</a>
+        <a href="https://www.linkedin.com/in/rajesh-dinda/" target="_blank" rel="noreferrer" class="external-link">LinkedIn</a>
+        <a href="https://leetcode.com/u/Rajesh-007/" target="_blank" rel="noreferrer" class="external-link">LeetCode</a>
+      </div>
+
+      <div class="misc-columns">
+        <div class="misc-col">
+          <h3>Experience &amp; Education</h3>
+          <ul class="misc-list">
+            <li>
+              <strong>AI Agent Developer Intern · Wesourceu</strong>
+              <span>Feb 2026 – May 2026</span>
+            </li>
+            <li>
+              <strong>B.Tech Computer Science (AI &amp; ML)</strong>
+              <span>Institute of Engineering &amp; Management, Kolkata · CGPA 8.3/10 · 2023–2027</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="misc-col">
+          <h3>Certifications (2025)</h3>
+          <ul class="tick-list">
+            <li>
+              <a href="https://coursera.org/share/c99aa30ca816dce29a04fc6a436092ee" target="_blank" rel="noreferrer" class="tick-btn checked">
+                <span class="tick">✓</span>
+                <span>IBM Generative AI Engineering</span>
+                <span class="cert-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.coursera.org/account/accomplishments/professional-cert/certificate/UUKSMB6MDHYV" target="_blank" rel="noreferrer" class="tick-btn checked">
+                <span class="tick">✓</span>
+                <span>IBM RAG &amp; Agentic AI</span>
+                <span class="cert-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/E90ZBY2WEEH1" target="_blank" rel="noreferrer" class="tick-btn checked">
+                <span class="tick">✓</span>
+                <span>Google Advanced Data Analytics</span>
+                <span class="cert-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/GD4A086O1GG6" target="_blank" rel="noreferrer" class="tick-btn checked">
+                <span class="tick">✓</span>
+                <span>Deep Learning Specialization</span>
+                <span class="cert-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <footer class="footer-note">
+        <span>© {{ build.year }} Rajesh Dinda · Built with Eleventy</span>
+        <button type="button" class="ninja-links" data-easter>Don&rsquo;t click this</button>
+      </footer>
+    </div>
+  </section>
+
+</div>
